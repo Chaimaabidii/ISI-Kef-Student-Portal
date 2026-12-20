@@ -71,13 +71,13 @@ Database: mabase
 
 ## Run the application
 
-Open the following URL in your browser:
+Open the application in your browser:
 
 ```text
-http://localhost/ABIDI_CHAIMA_2LSI%20D/index.php
+http://localhost/isi-kef-student-portal/
 ```
 
-Adjust the folder name in the URL if you renamed the project directory.
+Replace `isi-kef-student-portal` with the actual name of your project folder inside XAMPP's `htdocs` directory.
 
 ## Attribution
 
