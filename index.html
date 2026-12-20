@@ -1,0 +1,317 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Stay organized with our user-friendly Calendar featuring events, reminders, and a customizable interface. Built with HTML, CSS, and JavaScript. Start scheduling today!"
+    />
+    <meta
+      name="keywords"
+      content="calendar, events, reminders, javascript, html, css, open source coding"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css"
+      integrity="sha512-xh6O/CkQoPOWDdYTDqeRdPCVd1SpvCA9XXcUnZS2FmJNp1coAFzvtCN9BmamE+4aHK8yyUHUSCcJHgXloTyT2A=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    
+    <link rel="stylesheet" href="assets/css/style1.css" />
+
+
+
+    <!-- Icon Font Stylesheet -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="assets/vendor/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+    <link href="assets/vendor/animate/animate.min.css" rel="stylesheet">
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="assets/css/bootstrap.min.css" rel="stylesheet">
+
+
+    <title>Institut Superieur d'Informatique du Kef</title>
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body>
+    <header>
+       <!-- Spinner Start -->
+    <div id="spinner" class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+      <div class="spinner"></div>
+  </div>
+  <!-- Spinner End -->
+
+
+  <!-- Topbar Start -->
+  <div class="container-fluid bg-dark px-5 d-none d-lg-block">
+      <div class="row gx-0">
+          <div class="col-lg-8 text-center text-lg-start mb-2 mb-lg-0">
+              <div class="d-inline-flex align-items-center" style="height: 45px;">
+                  <small class="me-3 text-light"><i class="fa fa-map-marker-alt me-2"></i>5 Rue Saleh Ayech - 7100 Kef</small>
+                  <small class="me-3 text-light"><i class="fa fa-phone-alt me-2"></i>TÃ©l :+216 78 201 056 - Fax : (216) 78 200 237</small>
+                  <small class="text-light"><i class="fa fa-envelope-open me-2"></i>www.isikef.rnu.tn</small>
+              </div>
+          </div>
+          <div class="col-lg-4 text-center text-lg-end">
+              <div class="d-inline-flex align-items-center" style="height: 45px;">
+                  <a class="btn btn-sm btn-outline-light btn-sm-square rounded-circle me-2" href=""><i class="fab fa-twitter fw-normal"></i></a>
+                  <a class="btn btn-sm btn-outline-light btn-sm-square rounded-circle me-2" href="https://www.facebook.com/profile.php?id=100057592473413"><i class="fab fa-facebook-f fw-normal"></i></a>
+                  <a class="btn btn-sm btn-outline-light btn-sm-square rounded-circle me-2" href=""><i class="fab fa-linkedin-in fw-normal"></i></a>
+                  <a class="btn btn-sm btn-outline-light btn-sm-square rounded-circle me-2" href=""><i class="fab fa-instagram fw-normal"></i></a>
+                  <a class="btn btn-sm btn-outline-light btn-sm-square rounded-circle" href=""><i class="fab fa-youtube fw-normal"></i></a>
+              </div>
+          </div>
+      </div>
+  </div>
+  <!-- Topbar End -->
+
+
+  <!-- Navbar Start -->
+  <div class="container-fluid position-relative p-0">
+      <nav class="navbar navbar-expand-lg navbar-dark px-5 py-3 py-lg-0">
+          <a href="index.html" class="navbar-brand p-0">
+              <h1 class="m-0"><i class=""></i>ISI-KEF</h1>
+          </a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
+              <span class="fa fa-bars"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+              <div class="navbar-nav ms-auto py-0">
+                  <a href="index.php" class="nav-item nav-link active">ACCUEIL</a>
+                  <a href="pages/login_success.php" class="nav-item nav-link">PROFIL</a>
+                  <a href="pages/about.html" class="nav-item nav-link">L'INSTITUT</a>
+                  <a href="pages/service.html" class="nav-item nav-link">SERVICES</a>
+                  <div class="nav-item dropdown">
+                      <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">EVENEMENT</a>
+                      <div class="dropdown-menu m-0">
+                        <a href="pages/blog.html" class="dropdown-item">VOTRE JOURNEE</a>
+                        <a href="pages/detail.php" class="dropdown-item">VOTRE AVIS</a>
+                        <a href="index.html" class="dropdown-item">CALENDRIER</a>
+                    </div>
+                </div>
+                <div class="nav-item dropdown">
+                    <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">VIE ESTUDIANTINE</a>
+                    <div class="dropdown-menu m-0">
+                        <a href="pages/price.html" class="dropdown-item">ACTIVITEE CULTURELLES</a>
+                          <a href="pages/feature.html" class="dropdown-item">ACTIVITES SPORTIVES</a>
+                          <a href="pages/testimonial.html" class="dropdown-item">ENSEIGNANT</a>
+                          <a href="pages/quote.html" class="dropdown-item">CONTACT</a>
+                          <li><a href="pages/form_inscription.php" class="dropdown-item">INSCRIPTION</a></li>
+                          <li><a href="pages/authentification.php" class="dropdown-item">SE CONNECTER</a></li>
+                      </div>
+                  </div>
+                  <a href="pages/contact.html" class="nav-item nav-link">CONTACT US</a>
+              </div>
+              
+          </div>
+      </nav>
+      <div class="container-fluid bg-primary py-5 bg-header" style="margin-bottom: 90px;">
+          <div class="row py-5">
+              <div class="col-12 pt-lg-5 mt-lg-5 text-center">
+                  <h1 class="display-4 text-white animated zoomIn">EVENEMENT</h1>
+                  <a href="index.php" class="h5 text-white">ACCUEIL</a>
+                  <i class="far fa-circle text-white px-2"></i>
+                  <a href="index.html" class="h5 text-white">CALENDRIER</a>
+              </div>
+          </div>
+      </div>
+  </div>
+
+  <!-- Navbar End -->
+
+    </header>
+    
+    <div class="container">
+      <div class="left">
+        <div class="calendar">
+          <div class="month">
+            <i class="fas fa-angle-left prev"></i>
+            <div class="date">APRIL 2023</div>
+            <i class="fas fa-angle-right next"></i>
+          </div>
+          <div class="weekdays">
+            <div>Sun</div>
+            <div>Mon</div>
+            <div>Tue</div>
+            <div>Wed</div>
+            <div>Thu</div>
+            <div>Fri</div>
+            <div>Sat</div>
+          </div>
+          <div class="days"></div>
+          <div class="goto-today">
+            <div class="goto">
+              <input type="text" placeholder="mm/yyyy" class="date-input" />
+              <button class="goto-btn">Go</button>
+            </div>
+            <button class="today-btn">Today</button>
+          </div>
+        </div>
+      </div>
+      <div class="right">
+        <div class="today-date">
+          <div class="event-day">wed</div>
+          <div class="event-date">12th december 2022</div>
+        </div>
+        <div class="events"></div>
+        <div class="add-event-wrapper">
+          <div class="add-event-header">
+            <div class="title">Add Event</div>
+            <i class="fas fa-times close"></i>
+          </div>
+          <div class="add-event-body">
+            <div class="add-event-input">
+              <input type="text" placeholder="Event Name" class="event-name" />
+            </div>
+            <div class="add-event-input">
+              <input
+                type="text"
+                placeholder="Event Time From"
+                class="event-time-from"
+              />
+            </div>
+            <div class="add-event-input">
+              <input
+                type="text"
+                placeholder="Event Time To"
+                class="event-time-to"
+              />
+            </div>
+          </div>
+          <div class="add-event-footer">
+            <button class="add-event-btn">Add Event</button>
+          </div>
+        </div>
+      </div>
+      <button class="add-event">
+        <i class="fas fa-plus"></i>
+      </button>
+    </div>
+
+    <!-- <div class="credits">
+      <p>
+        <a href="pages/login_success.php" target="_blank">RETOUR</a>
+      </p>
+      <p>
+        Crafted with â¤ï¸ by
+        <a href="https://youtu.be/6EVgmpm4z5U" target="_blank">Isi Source Coding</a>
+      </p>
+    </div> -->
+     <!-- Footer Start -->
+     <footer>
+     <div class="container-fluid bg-dark text-light mt-5 wow fadeInUp" data-wow-delay="0.1s">
+      <div class="container">
+          <div class="row gx-5">
+              <div class="col-lg-4 col-md-6">
+                  <div class="d-flex flex-column align-items-center justify-content-center text-center bg-primary p-4">
+                      <a href="index.html" class="navbar-brand">
+                          <h1 class="m-0 text-white"><i class=""></i>Lâ€™INSTITUT</h1>
+                      </a>
+                      <p class="mt-3 mb-4">Notre institut d'informatique du kef vous propose une formation de qualitÃ© pour rÃ©pondre aux exigences du marchÃ© de l'emploi. </p>
+                      <form action="">
+                          <div class="input-group">
+                              <input type="text" class="form-control border-white p-3" placeholder="Your Email">
+                              <button class="btn btn-dark">Sign Up</button>
+                          </div>
+                      </form>
+                  </div>
+              </div>
+              <div class="col-lg-8 col-md-6">
+                  <div class="row gx-5">
+                      <div class="col-lg-4 col-md-12 pt-5 mb-5">
+                          <div class="section-title section-title-sm position-relative pb-3 mb-4">
+                              <h3 class="text-light mb-0">CONTACTE</h3>
+                          </div>
+                          <div class="d-flex mb-2">
+                              <i class="bi bi-geo-alt text-primary me-2"></i>
+                              <p class="mb-0">5 Rue Saleh Ayech - 7100 Kef</p>
+                          </div>
+                          <div class="d-flex mb-2">
+                              <i class="bi bi-envelope-open text-primary me-2"></i>
+                              <p class="mb-0">Isikef@example.com</p>
+                          </div>
+                          <div class="d-flex mb-2">
+                              <i class="bi bi-telephone text-primary me-2"></i>
+                              <p class="mb-0">TÃ©l.: (216) 78 201 056 </p>
+                          </div>
+                          <div class="d-flex mt-4">
+                              <a class="btn btn-primary btn-square me-2" href="#"><i class="fab fa-twitter fw-normal"></i></a>
+                              <a class="btn btn-primary btn-square me-2" href="https://www.facebook.com/profile.php?id=100057592473413"><i class="fab fa-facebook-f fw-normal"></i></a>
+                              <a class="btn btn-primary btn-square me-2" href="#"><i class="fab fa-linkedin-in fw-normal"></i></a>
+                              <a class="btn btn-primary btn-square" href="#"><i class="fab fa-instagram fw-normal"></i></a>
+                          </div>
+                      </div>
+                      <div class="col-lg-4 col-md-12 pt-0 pt-lg-5 mb-5">
+                          <div class="section-title section-title-sm position-relative pb-3 mb-4">
+                              <h3 class="text-light mb-0">Lâ€™INSTITUT</h3>
+                          </div>
+                          <div class="link-animated d-flex flex-column justify-content-start">
+                              <a class="text-light mb-2" href="index.html"><i class="bi bi-arrow-right text-primary me-2"></i>ACCUEIL</a>
+                              <a class="text-light mb-2" href="pages/about.html"><i class="bi bi-arrow-right text-primary me-2"></i>L'INSTITUT</a>
+                              <a class="text-light mb-2" href="pages/service.html"><i class="bi bi-arrow-right text-primary me-2"></i>Services</a>
+                              <a class="text-light mb-2" href="pages/blog.html"><i class="bi bi-arrow-right text-primary me-2"></i>EVENEMENT</a>
+                              <a class="text-light mb-2" href="pages/price.html"><i class="bi bi-arrow-right text-primary me-2"></i>VIE ESTUDIANTINE</a>
+                              <a class="text-light" href="pages/contact.html"><i class="bi bi-arrow-right text-primary me-2"></i>Contact </a>
+                              
+                          </div>
+                      </div>
+                      <div class="col-lg-4 col-md-12 pt-0 pt-lg-5 mb-5">
+                          <div class="section-title section-title-sm position-relative pb-3 mb-4">
+                              <h3 class="text-light mb-0">LIENS UTILES</h3>
+                          </div>
+                          <div class="link-animated d-flex flex-column justify-content-start">
+                            <a class="text-light mb-2" href="http://www.uj.rnu.tn/Fr/accueil_46_4"><i class="bi bi-arrow-right text-primary me-2"></i>UNIVERSITE JENDOUBA</a>
+                            <a class="text-light mb-2" href="https://www4.inscription.tn/"><i class="bi bi-arrow-right text-primary me-2"></i>Inscription en ligne</a>
+                            <a class="text-light mb-2" href="https://www.ooun.rnu.tn/web/ar/index.php"><i class="bi bi-arrow-right text-primary me-2"></i>Oeuvres universitaires</a>
+                            <a class="text-light mb-2" href="https://www.emploi.nat.tn/fo/Fr/global.php"><i class="bi bi-arrow-right text-primary me-2"></i> Emploi</a>
+                            <a class="text-light mb-2" href="http://www.cnudst.rnrt.tn/"><i class="bi bi-arrow-right text-primary me-2"></i>CNUDST</a>
+                            <a class="text-light" href="http://www.parcours-lmd.salima.tn/"><i class="bi bi-arrow-right text-primary me-2"></i>Parcours LMD</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Footer End -->
+  <!-- <div class="container-fluid text-white" style="background: #061429;"> -->
+      <!-- <div class="container">
+          <div class="row">
+              <div class="col-lg-8 col-md-6">
+                  <div class="d-flex align-items-center justify-content-center" style="height: 75px;">
+                      <p class="mb-0">&copy; <a class="text-white border-bottom" href="#">Isi kef</a>. All Rights Reserved. 
+          
+          /*** This template is free as long as you keep the footer authorâ€™s credit link/attribution link/backlink. If you'd like to use the template without the footer authorâ€™s credit link/attribution link/backlink, you can purchase the Credit Removal License from "https://htmlcodex.com/credit-removal". Thank you for your support. ***/-->
+          <!-- Designed by <a class="text-white border-bottom" href="https://htmlcodex.com">HTML Codex</a></p>
+                  </div>
+              </div>
+          </div>
+      </div> -->
+  <!-- </div>  -->
+</footer>
+
+    <script src="assets/js/script.js"></script>
+        <!-- JavaScript Libraries -->
+        <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+        <script src="assets/vendor/wow/wow.min.js"></script>
+        <script src="assets/vendor/easing/easing.min.js"></script>
+        <script src="assets/vendor/waypoints/waypoints.min.js"></script>
+        <script src="assets/vendor/counterup/counterup.min.js"></script>
+        <script src="assets/vendor/owlcarousel/owl.carousel.min.js"></script>
+        <!-- Template Javascript -->
+    <script src="assets/js/main.js"></script>
+
+
+</body>
+
+</html>
+
+

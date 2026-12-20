@@ -1,0 +1,11 @@
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Incomplete downloads and archives
+*.crdownload
+*.zip
+
+# Personal, unreferenced downloads
+assets/images/Téléchargements/
