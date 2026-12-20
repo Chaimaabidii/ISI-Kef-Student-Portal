@@ -79,6 +79,6 @@ http://localhost/isi-kef-student-portal/
 
 Replace `isi-kef-student-portal` with the actual name of your project folder inside XAMPP's `htdocs` directory.
 
-## Attribution
+## Copyright
 
-The visual interface is based on the **Startup Website Template** by [HTML Codex](https://htmlcodex.com/startup-website-template). See [LICENSE.txt](LICENSE.txt) for its license terms.
+© ISI Kef. All rights reserved.
